@@ -59,7 +59,7 @@ torchvision==0.20.1+cu124
 torchaudio==2.5.1+cu124
 # CosyVoice
 conformer==0.3.2
-diffusers==0.29.0
+diffusers==0.38.0
 gdown==5.1.0
 grpcio==1.57.0
 grpcio-tools==1.57.0
